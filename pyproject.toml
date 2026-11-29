@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stegoabody"
+dynamic = ["version"]
+description = "Linux command-line tool that classifies an image as Clean or Stego using a CNN (V5 model)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["steganalysis", "steganography", "cnn", "image-forensics", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+]
+dependencies = [
+    "tensorflow>=2.19,<3",
+    "keras>=3.10",
+    "numpy",
+    "Pillow>=9.1",
+]
+
+[project.scripts]
+stegoabody = "stegoabody.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "stegoabody.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+stegoabody = ["models/*.h5"]

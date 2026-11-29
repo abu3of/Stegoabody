@@ -1,0 +1,6 @@
+# Runtime dependencies (same as pyproject.toml).
+# On a machine without a GPU you may use "tensorflow-cpu" instead of "tensorflow".
+tensorflow>=2.19,<3
+keras>=3.10
+numpy
+Pillow>=9.1

@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tests / tooling
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+
+# Never commit datasets or training artifacts
+Dataset/
+Dataset_Balanced/
+*.zip
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
